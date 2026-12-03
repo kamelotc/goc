@@ -30,3 +30,12 @@
   name: Dominique Brouillon
   track: Bachelor Concepteur Développeur d'Applications
   promo: "2028"
+
+- id: colomban-camelot
+  name: Colomban Camelot
+  track: Bachelor Développeur Fullstack
+  promo: "2028"
+  links:
+    - { label: Refactoring Guru — Mémento, url: "https://refactoring.guru/fr/design-patterns/memento" }
+    - { label: Wikipédia, url: "https://fr.wikipedia.org/wiki/Mémento_(patron_de_conception" }
+    - { label: GeeksforGeeks — Memento Design Pattern, url: "https://www.geeksforgeeks.org/system-design/memento-design-pattern/" }
